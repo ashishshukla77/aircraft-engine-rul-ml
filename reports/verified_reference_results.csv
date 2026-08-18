@@ -1,0 +1,3 @@
+dataset,model,window_size,rul_cap,rmse,mae,r2,nasa_score,result_status
+FD001,XGBoost,30,125,18.56,14.34,0.610,95459,verified_reference
+FD001,XGBoost,50,125,15.52,11.51,0.755,,verified_reference_ablation
